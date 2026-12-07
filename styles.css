@@ -1,6 +1,16 @@
 #contenedor {
-    align-items: center;
-    justify-content: center;
-    display: flex;
-    
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+#navegador {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgba(48, 48, 211, 0.849);
+
 }
