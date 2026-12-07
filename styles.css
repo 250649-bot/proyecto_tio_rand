@@ -14,3 +14,9 @@
   color: rgba(48, 48, 211, 0.849);
 
 }
+#con{
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
